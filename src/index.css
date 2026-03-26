@@ -1,0 +1,22 @@
+/* Background like doc */
+.dashboard-bg {
+  background-color: #dfeaf3;
+  min-height: 100vh;
+}
+
+/* Card styling */
+.product-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image styling */
+.card-img-top {
+  height: 150px;
+  object-fit: cover;
+}
